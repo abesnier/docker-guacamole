@@ -9,7 +9,7 @@
 >
 > Still, make a backup of your db before upgrading.
 >
-> Refer to the [upgrade instructions](https://gitHu
+> Refer to the [upgrade instructions](https://github.com/abesnier/docker-guacamole/blob/master/UPGRADE.md) for more information.
  
 **This is a fork of oznu/docker-guacamole, updated to tomcat 9.0.&ast; (guacamole is not compatible with tomcat10), postgresql 13/14/15/16/17/18 (see below), guacamole 1.6.*, and s6_overlay 3.2.**
 
