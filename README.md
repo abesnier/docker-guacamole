@@ -27,7 +27,7 @@
 
 # What's new / Changelog
 
-**2026-12-10** - Updated to Tomcat 9.0.125.
+**2026-12-10** - Updated to Tomcat 9.0.125. Added PostgreSQL 19 variants to Noble and Resolute images.
 
 **2026-12-02** - Updated to PostgreSQL JDBC 42.7.15
 
