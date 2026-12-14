@@ -147,8 +147,8 @@ ARG GUAC_VER
 # guacd is always built from the tip of main here, independent of GUAC_VER;
 # GUAC_VER only names the pre-built client artifacts below.
 RUN set -xe && mkdir -p /git /src/client \
-#  && cd /git && git clone https://github.com/apache/guacamole-server.git --depth=1 -b main \
-  && cd /git && git clone --single-branch --branch fix-2349 https://github.com/abesnier/guacamole-server.git \
+  && cd /git && git clone https://github.com/apache/guacamole-server.git --depth=1 -b main \
+  # && cd /git && git clone --single-branch --branch fix-2349 https://github.com/abesnier/guacamole-server.git \ ## GUACAMOLE-2349 fix has been merged into main, no need to use my patch
   && mv /git/guacamole-server /src/guacamole-server \
   && rm -rf /git \
   # This variant always targets the current 1.6.x extension set - it tracks
